@@ -155,12 +155,14 @@ ul{margin:0;padding:0;list-style:none}
   font-size:.74rem;font-weight:700;letter-spacing:.1em;color:#7A889A;text-transform:uppercase;padding:16px;
 }
 .slot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slot video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .slot.filled::before{display:none}
 .slot.filled{border-style:solid;border-color:var(--line)}
 .slot--sq{aspect-ratio:1/1}
 .slot--land{aspect-ratio:4/3}
 .slot--wide{aspect-ratio:16/9}
 .slot--hero{aspect-ratio:4/3}
+.slot--portrait{aspect-ratio:9/16;width:min(330px,100%);justify-self:center}
 .slot--film{aspect-ratio:3/2}
 
 /* product cards */
@@ -367,8 +369,9 @@ form.card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:2
         </div>
         <p class="hero-note">Reply in English &amp; Arabic · WeChat available · Dubai, Istanbul &amp; EU buyers welcome</p>
       </div>
-      <figure class="slot slot--hero hero-slot" data-label="HERO PHOTO · shoes + factory · 1200 × 900">
-        <img src="images/hero-factory.jpg" alt="Knit sock shoes produced at our Quanzhou factory for the Middle East and European market" onload="this.parentElement.classList.add('filled')" onerror="this.remove()">
+      <figure class="slot slot--portrait hero-slot filled" data-label="HERO VIDEO · 竖屏 · factory loop">
+        <img src="images/hero-factory.jpg" alt="Knit sock shoes produced at our Quanzhou factory for the Middle East and European market">
+        <video autoplay muted loop playsinline preload="auto" poster="images/hero-factory.jpg" onerror="this.remove()"><source src="hero-factory-loop.mp4" type="video/mp4" onerror="this.parentElement.remove()"></video>
       </figure>
     </div>
   </div>
